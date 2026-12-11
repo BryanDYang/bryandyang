@@ -4,10 +4,6 @@
 
  - 🔭  I'm Bryan, an Artificial Intelligence, Mathematics & Statistics enthusiast and lifelong learner.
  - 🌱  Learning machine learning, artificial intelligence, computer systems, mathematics, modeling, and optimization.
- 
- <p align="left">
-   <img src="https://github-readme-streak-stats.herokuapp.com/?user=bryandyang&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="Bryan's GitHub Stats" width=400 />
-</p>
 
 <div align="left">
  
