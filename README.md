@@ -2,7 +2,7 @@
  <h1><b>Welcome!</b></h1>
 </div>
 
- - 🔭  I'm Bryan, an Artificial Intelligence major student, Mathematics & Statistics enthusiast and lifelong learner.
+ - 🔭  I'm Bryan, an Artificial Intelligence, Mathematics & Statistics enthusiast and lifelong learner.
  - 🌱  Learning machine learning, artificial intelligence, computer systems, mathematics, modeling, and optimization.
  
  <p align="left">
